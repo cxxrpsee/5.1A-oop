@@ -1,0 +1,6 @@
+﻿  pch.cpp
+  Line.cpp
+  UnitTest1.cpp
+C:\Users\Артём\source\repos\5.1Aoop\UnitTest1\UnitTest1.cpp(20,23): warning C4101: 'e': unreferenced local variable
+  Generating Code...
+  UnitTest1.vcxproj -> C:\Users\Артём\source\repos\5.1Aoop\x64\Debug\UnitTest1.dll

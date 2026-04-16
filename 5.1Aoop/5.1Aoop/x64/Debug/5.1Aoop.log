@@ -1,0 +1,9 @@
+﻿  Line.cpp
+  main.cpp
+C:\Users\Артём\source\repos\5.1Aoop\5.1Aoop\main.cpp(7,5): warning C4297: 'func': function assumed not to throw an exception but does
+      C:\Users\Артём\source\repos\5.1Aoop\5.1Aoop\main.cpp(7,5):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\Users\Артём\source\repos\5.1Aoop\5.1Aoop\main.cpp(51,31): warning C4101: 'e': unreferenced local variable
+  Generating Code...
+  5.1Aoop.vcxproj -> C:\Users\Артём\source\repos\5.1Aoop\x64\Debug\5.1Aoop.exe
